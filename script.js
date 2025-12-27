@@ -15,7 +15,16 @@ function CalculateBMI() {
 
   let bmi = weight / (heightMeters * heightMeters);
 
+   if (bmi < 18.5) {
+    category = "Underweight";
+  } else if (bmi >= 18.5 && bmi < 25) {
+    category = "Normal";
+  } else {
+    category = "Obesity";
+  }
+
   document.getElementById("result").innerText = `Your BMI is: ${bmi.toFixed(
     2
   )}`;
 }
+
