@@ -25,6 +25,7 @@ function CalculateBMI() {
 
   document.getElementById("result").innerText = `Your BMI is: ${bmi.toFixed(
     2
-  )}`;
+  )} (${category})`;
 }
+
 
